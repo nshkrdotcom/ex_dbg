@@ -10518,7 +10518,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                                  'Elixir.ElixirScope.MessageInterceptorTest',
                                              registered => #{},
                                              file =>
-                                                 <<"/home/home/p/g/n/ex_dbg/test/elixir_scope/message_interceptor_test.exs">>,
+                                                 <<"test/elixir_scope/message_interceptor_test.exs">>,
                                              test =>
                                                  'test initialization can set different tracing levels',
                                              describe_line => 54,
@@ -10613,7 +10613,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                                  'Elixir.ElixirScope.MessageInterceptorTest',
                                              registered => #{},
                                              file =>
-                                                 <<"/home/home/p/g/n/ex_dbg/test/elixir_scope/message_interceptor_test.exs">>,
+                                                 <<"test/elixir_scope/message_interceptor_test.exs">>,
                                              test =>
                                                  'test initialization can set different tracing levels',
                                              describe_line => 54,
@@ -11929,7 +11929,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                   178,0,14,108,105,98,47,105,110,115,112,101,
                                   99,116,46,101,120,0,0,0,84,121,112,101,0,0,0,
                                   16,0,0,0,3,0,0,0,4,15,255,0,132,0,64,0,1>>,
-                                "/home/home/p/g/n/ex_dbg/_build/test/lib/elixir_scope/consolidated/Elixir.Inspect.beam",
+                                "_build/test/lib/elixir_scope/consolidated/Elixir.Inspect.beam",
                                 #Ref<0.378224848.202637318.221432>}},
                               <0.210.0>}}
 ** tracer received garbage: {trace_msg,
@@ -12981,7 +12981,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                   178,0,14,108,105,98,47,105,110,115,112,101,
                                   99,116,46,101,120,0,0,0,84,121,112,101,0,0,0,
                                   16,0,0,0,3,0,0,0,4,15,255,0,132,0,64,0,1>>,
-                                "/home/home/p/g/n/ex_dbg/_build/test/lib/elixir_scope/consolidated/Elixir.Inspect.beam",
+                                "_build/test/lib/elixir_scope/consolidated/Elixir.Inspect.beam",
                                 #Ref<0.378224848.202637318.221432>}}}}
 
 
@@ -13070,7 +13070,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                       'Elixir.ElixirScope.MessageInterceptorTest',
                                      registered => #{},
                                      file =>
-                                      <<"/home/home/p/g/n/ex_dbg/test/elixir_scope/message_interceptor_test.exs">>,
+                                      <<"test/elixir_scope/message_interceptor_test.exs">>,
                                      test =>
                                       'test initialization can set different tracing levels',
                                      describe_line => 54,test_type => test,
@@ -13182,7 +13182,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                       'Elixir.ElixirScope.MessageInterceptorTest',
                                      registered => #{},
                                      file =>
-                                      <<"/home/home/p/g/n/ex_dbg/test/elixir_scope/message_interceptor_test.exs">>,
+                                      <<"test/elixir_scope/message_interceptor_test.exs">>,
                                      test =>
                                       'test initialization can set different tracing levels',
                                      describe_line => 54,test_type => test,
@@ -13212,7 +13212,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                       'Elixir.ElixirScope.MessageInterceptorTest',
                                      registered => #{},
                                      file =>
-                                      <<"/home/home/p/g/n/ex_dbg/test/elixir_scope/message_interceptor_test.exs">>,
+                                      <<"test/elixir_scope/message_interceptor_test.exs">>,
                                      test =>
                                       'test initialization can set different tracing levels',
                                      describe_line => 54,test_type => test,
@@ -13242,7 +13242,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                       'Elixir.ElixirScope.MessageInterceptorTest',
                                      registered => #{},
                                      file =>
-                                      <<"/home/home/p/g/n/ex_dbg/test/elixir_scope/message_interceptor_test.exs">>,
+                                      <<"test/elixir_scope/message_interceptor_test.exs">>,
                                      test =>
                                       'test initialization can set different tracing levels',
                                      describe_line => 54,test_type => test,
@@ -13291,7 +13291,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                       'Elixir.ElixirScope.MessageInterceptorTest',
                                      registered => #{},
                                      file =>
-                                      <<"/home/home/p/g/n/ex_dbg/test/elixir_scope/message_interceptor_test.exs">>,
+                                      <<"test/elixir_scope/message_interceptor_test.exs">>,
                                      test =>
                                       'test message interception captures GenServer call messages',
                                      describe_line => 106,test_type => test,
@@ -13373,7 +13373,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                       'Elixir.ElixirScope.MessageInterceptorTest',
                                      registered => #{},
                                      file =>
-                                      <<"/home/home/p/g/n/ex_dbg/test/elixir_scope/message_interceptor_test.exs">>,
+                                      <<"test/elixir_scope/message_interceptor_test.exs">>,
                                      test =>
                                       'test message interception captures GenServer call messages',
                                      describe_line => 106,test_type => test,
@@ -13404,7 +13404,7 @@ Running ExUnit with seed: 62341, max_cases: 48
                                       'Elixir.ElixirScope.MessageInterceptorTest',
                                      registered => #{},
                                      file =>
-                                      <<"/home/home/p/g/n/ex_dbg/test/elixir_scope/message_interceptor_test.exs">>,
+                                      <<"test/elixir_scope/message_interceptor_test.exs">>,
                                      test =>
                                       'test message interception captures GenServer call messages',
                                      describe_line => 106,test_type => test,
